@@ -26,6 +26,8 @@ Nieoficjalne spolszczenie gry Real War: Rogue States.
 
 Wymaga angielskiej wersji gry. Głosy i filmy są po angielsku. Nie usuwaj ani nie aktualizuj `ddraw.dll`: gra była testowana z DDrawCompat 0.7.2.
 
+Paczka nie zawiera plików gry, modyfikuje tylko pliki Twojej własnej kopii.
+
 ## English
 
 Unofficial Polish translation of Real War: Rogue States.
@@ -33,7 +35,7 @@ Unofficial Polish translation of Real War: Rogue States.
 - missions, menus, units, buildings and messages in Polish
 - translated buttons and graphics
 - Polish letters
-- full screen, VSync and FPS limit (fix for new systems)
+- full screen, VSync and FPS limit (adjusted for modern systems)
 
 ### Installation
 
@@ -42,6 +44,8 @@ Unofficial Polish translation of Real War: Rogue States.
 3. Start the game.
 
 Requires the English version of the game. Voices and videos stay in English. Do not delete or update `ddraw.dll`: tested with DDrawCompat 0.7.2.
+
+This package contains no game files. It only modifies the files of your own copy of the game.
 
 ---
 Pomysł, kierunek i testy w grze: korzychxp. Kod i teksty napisane z pomocą Claude (AI).
